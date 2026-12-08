@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Android-Auto&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Android-Auto banner" />
 # MuseAi-Android-Auto
 > MuseAI Android Auto - a static, Pages-ready showcase and support hub for an Android Auto-focused MuseAI starter scaffold, with setup notes and community links.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -8,6 +7,14 @@
 </div>
 
 ---
+## Diagrams
+
+![The static site, 14 pages in site/](images/site-pages.png)
+
+![Preview it, then deploy it](images/deploy-paths.png)
+
+![What this is, and what it is not](images/honest-boundary.png)
+
 
 # MuseAI Android Auto
 
