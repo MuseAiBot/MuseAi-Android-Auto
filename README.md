@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Android-Auto
+
+![MuseAi-Android-Auto](assets/hero.svg)
 > MuseAI Android Auto - a static, Pages-ready showcase and support hub for an Android Auto-focused MuseAI starter scaffold, with setup notes and community links.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)

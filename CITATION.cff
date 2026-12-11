@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Android-Auto, please cite it as below."
+type: software
+title: MuseAi-Android-Auto
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "MuseAI Android Auto - a static, Pages-ready showcase and support hub for an Android Auto-focused MuseAI starter scaffold, with setup notes and community links."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Android-Auto"
+url: "https://museaibot.github.io/MuseAi-Android-Auto/"
+license: MIT
+keywords:
+  - android-auto
+  - car
+  - driving
+  - fedpromptly
+  - html
+  - muse-ai
+  - museai
+  - museaiagent
